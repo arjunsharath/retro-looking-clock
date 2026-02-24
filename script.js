@@ -37,7 +37,7 @@ document.getElementById("toggle").onclick = () => {
 updateClock();
 setInterval(updateClock, 1000);
 
-/* -------- MATRIX -------- */
+/* MATRIX */
 const canvas = document.getElementById("matrix");
 const ctx = canvas.getContext("2d");
 
@@ -53,13 +53,12 @@ const fontSize = 14;
 let drops = [];
 
 function initDrops() {
-  const cols = Math.floor(canvas.width / fontSize);
-  drops = Array(cols).fill(0);
+  drops = Array(Math.floor(canvas.width / fontSize)).fill(0);
 }
 initDrops();
 
 function drawMatrix() {
-  ctx.fillStyle = "rgba(0, 0, 0, 0.05)";
+  ctx.fillStyle = "rgba(0,0,0,0.05)";
   ctx.fillRect(0, 0, canvas.width, canvas.height);
 
   ctx.fillStyle = "#00ff66";
@@ -69,7 +68,7 @@ function drawMatrix() {
     const text = chars[Math.floor(Math.random() * chars.length)];
     ctx.fillText(text, i * fontSize, drops[i] * fontSize);
 
-    if (drops[i] * fontSize > canvas.height && Math.random() > 0.975) {
+    if (drops[i] * fontSize > canvas.height && Math.random() > 0.98) {
       drops[i] = 0;
     }
     drops[i]++;
