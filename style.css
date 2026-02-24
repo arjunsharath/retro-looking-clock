@@ -1,9 +1,8 @@
-/* ---------- RESET ---------- */
 * {
   box-sizing: border-box;
 }
 
-/* ---------- BASE ---------- */
+/* BASE */
 body {
   margin: 0;
   background: black;
@@ -12,14 +11,14 @@ body {
   overflow: hidden;
 }
 
-/* ---------- MATRIX ---------- */
+/* MATRIX */
 #matrix {
   position: fixed;
   inset: 0;
   z-index: 0;
 }
 
-/* ---------- PAGE LAYOUT ---------- */
+/* PAGE LAYOUT */
 .page {
   position: relative;
   z-index: 2;
@@ -30,7 +29,7 @@ body {
   padding: 40px 16px;
 }
 
-/* ---------- TOGGLE ---------- */
+/* TOGGLE */
 #toggle {
   position: fixed;
   top: 16px;
@@ -43,7 +42,7 @@ body {
   z-index: 3;
 }
 
-/* ---------- GLASS CONTAINER ---------- */
+/* GLASS */
 .clock-wrapper {
   background: rgba(0, 0, 0, 0.7);
   padding: 28px;
@@ -52,13 +51,13 @@ body {
   max-width: 100%;
 }
 
-/* ---------- CLOCK ---------- */
+/* CLOCK */
 .clock {
   display: flex;
   gap: 20px;
 }
 
-/* ---------- UNITS ---------- */
+/* UNITS */
 .unit {
   border: 2px solid #00ff66;
   padding: 18px;
@@ -80,7 +79,7 @@ body {
   justify-content: center;
 }
 
-/* ---------- SLIDE ---------- */
+/* ANIMATION */
 .slide {
   animation: slideUp 0.3s ease;
 }
@@ -96,15 +95,13 @@ body {
   }
 }
 
-/* ---------- CRT ---------- */
+/* CRT */
 .crt {
   text-shadow: 0 0 8px #00ff66;
 }
 
-/* ===================================================== */
-/* ================= MOBILE RESPONSIVE ================= */
-/* ===================================================== */
-@media (max-width: 768px) {
+/* 🔴 MOBILE – THIS NOW WORKS */
+@media screen and (max-width: 600px) {
 
   .page {
     align-items: flex-start;
@@ -112,9 +109,9 @@ body {
   }
 
   .clock {
-    flex-direction: column;      /* FORCE VERTICAL */
+    flex-direction: column !important;
     align-items: center;
-    gap: 18px;
+    gap: 20px;
   }
 
   .unit {
@@ -123,7 +120,7 @@ body {
   }
 
   .digit {
-    font-size: 44px;
+    font-size: 42px;
     height: 52px;
   }
 }
