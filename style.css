@@ -1,0 +1,129 @@
+/* ---------- RESET ---------- */
+* {
+  box-sizing: border-box;
+}
+
+/* ---------- BASE ---------- */
+body {
+  margin: 0;
+  background: black;
+  font-family: monospace;
+  color: #00ff66;
+  overflow: hidden;
+}
+
+/* ---------- MATRIX ---------- */
+#matrix {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+}
+
+/* ---------- PAGE LAYOUT ---------- */
+.page {
+  position: relative;
+  z-index: 2;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 16px;
+}
+
+/* ---------- TOGGLE ---------- */
+#toggle {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  background: black;
+  color: #00ff66;
+  border: 1px solid #00ff66;
+  padding: 6px 12px;
+  cursor: pointer;
+  z-index: 3;
+}
+
+/* ---------- GLASS CONTAINER ---------- */
+.clock-wrapper {
+  background: rgba(0, 0, 0, 0.7);
+  padding: 28px;
+  border-radius: 14px;
+  backdrop-filter: blur(6px);
+  max-width: 100%;
+}
+
+/* ---------- CLOCK ---------- */
+.clock {
+  display: flex;
+  gap: 20px;
+}
+
+/* ---------- UNITS ---------- */
+.unit {
+  border: 2px solid #00ff66;
+  padding: 18px;
+  min-width: 110px;
+  text-align: center;
+}
+
+.label {
+  font-size: 14px;
+  opacity: 0.7;
+  margin-bottom: 6px;
+}
+
+.digit {
+  font-size: 48px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ---------- SLIDE ---------- */
+.slide {
+  animation: slideUp 0.3s ease;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* ---------- CRT ---------- */
+.crt {
+  text-shadow: 0 0 8px #00ff66;
+}
+
+/* ===================================================== */
+/* ================= MOBILE RESPONSIVE ================= */
+/* ===================================================== */
+@media (max-width: 768px) {
+
+  .page {
+    align-items: flex-start;
+    padding-top: 120px;
+  }
+
+  .clock {
+    flex-direction: column;      /* FORCE VERTICAL */
+    align-items: center;
+    gap: 18px;
+  }
+
+  .unit {
+    width: 100%;
+    max-width: 260px;
+  }
+
+  .digit {
+    font-size: 44px;
+    height: 52px;
+  }
+}

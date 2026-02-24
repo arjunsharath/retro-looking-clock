@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Retro Matrix Clock</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <canvas id="matrix"></canvas>
+
+  <button id="toggle">12H</button>
+
+  <!-- Layout wrapper -->
+  <div class="page">
+    <div class="clock-wrapper crt">
+      <div class="clock">
+        <div class="unit">
+          <div class="label">HH</div>
+          <div class="digit" id="hh">00</div>
+        </div>
+
+        <div class="unit">
+          <div class="label">MM</div>
+          <div class="digit" id="mm">00</div>
+        </div>
+
+        <div class="unit">
+          <div class="label">SS</div>
+          <div class="digit" id="ss">00</div>
+        </div>
+
+        <div class="unit" id="ampm-box">
+          <div class="label">AM/PM</div>
+          <div class="digit" id="ampm">AM</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
